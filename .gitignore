@@ -1,0 +1,12 @@
+@"
+# OS generated files (Windows)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Dependency & Environment
+node_modules/
+__pycache__/
+.env
+*.log
